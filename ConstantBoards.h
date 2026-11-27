@@ -90,4 +90,13 @@ namespace Boards
 		static constexpr const char *git = "https://github.com/starfactorypixel/SlaveECU_IO";
 		using features_t = Consts::features_io_t;
 	};
+
+	template<> 
+	struct Info<Consts::BOARD_TYPE_MAIN>
+	{
+		static constexpr const char *name = "MainECU";
+		static constexpr const char *desc = "Main board control for Pixel project";
+		static constexpr const char *git = "https://github.com/starfactorypixel/MainECU";
+		using features_t = Consts::features_main_t;
+	};
 }

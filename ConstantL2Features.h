@@ -45,33 +45,38 @@ namespace Consts
 	};
 	static_assert(sizeof(features_ioframe_t) == features_length, "Wrong struct length");
 	
-	// Вожможности платы SteeringRackECU
+	// Возможности платы SteeringRackECU
 	struct __attribute__((packed)) features_steeringrack_t
 	{
 		uint8_t _padding[7];
 	};
 	static_assert(sizeof(features_steeringrack_t) == features_length, "Wrong struct length");
 
-	// Вожможности платы ButtonECU
+	// Возможности платы ButtonECU
 	struct __attribute__((packed)) features_button_t
 	{
 		uint8_t _padding[7];
 	};
 	static_assert(sizeof(features_button_t) == features_length, "Wrong struct length");
 	
-	// Вожможности платы LightECU
+	// Возможности платы LightECU
 	struct __attribute__((packed)) features_light_t
 	{
 		uint8_t _padding[7];
 	};
 	static_assert(sizeof(features_light_t) == features_length, "Wrong struct length");
 	
-	// Вожможности платы DoorECU
+	// Возможности платы DoorECU
 	struct __attribute__((packed)) features_door_t
 	{
 		uint8_t _padding[7];
 	};
 	static_assert(sizeof(features_door_t) == features_length, "Wrong struct length");
 	
-
+	// Возможности платы MainECU
+	struct __attribute__((packed)) features_main_t
+	{
+		uint8_t _padding[7];
+	};
+	static_assert(sizeof(features_main_t) == features_length, "Wrong struct length");
 }
